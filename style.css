@@ -1,0 +1,272 @@
+/* ========== Base Styles ========== */
+/* body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #e0f0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  animation: fadeIn 1.2s ease-in-out both; */
+}
+
+/* ========== Form Design ========== */
+.register-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 20px rgba(180, 200, 255, 0.2);
+  width: 100%;
+  max-width: 500px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+h2 {
+  text-align: center;
+  color: #6b5b95;
+  margin-bottom: 30px;
+}
+
+label {
+  font-weight: 600;
+  color: #d36f94;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select,
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cce7f6;
+  background-color: #f9fbff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #a0d4ff;
+  box-shadow: 0 0 8px #a0d4ff66;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.btn-register {
+  background-color: #f8a5c2;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.btn-register:hover {
+  background-color: #e684a4;
+  animation: wiggle 0.3s ease-in-out;
+}
+
+.cute-img {
+  display: block;
+  margin: 0 auto 20px auto;
+  width: 80px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ========== Dashboard Styles ========== */
+.form-group {
+  animation: slideUp 0.6s ease-in-out both;
+}
+
+.btn-primary:hover,
+.btn-danger:hover {
+  animation: wiggle 0.3s ease-in-out;
+}
+
+/* ========== Animations ========== */
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(1.5deg); }
+  50% { transform: rotate(-1.5deg); }
+  75% { transform: rotate(1deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ========== Misc ========== */
+.fade-in {
+  animation: fadeIn 1.2s ease-in-out both;
+}
+
+#currentPhoto {
+  animation: fadeIn 0.8s ease-in-out both;
+}
+ body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #fff0f5;
+      overflow-x: hidden;
+      animation: fadeIn 1.2s ease-in-out both;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #f7a8c3;
+      /* height: 100vh; */
+      display: flex;
+      flex-direction: column;
+      animation: slideInLeft 0.8s ease-out both;
+    }
+
+    .bg-pink{
+      background-color: #f7a8c3;
+    }
+
+    .bg-light-pink {
+      background-color: #eec1cf;
+    }
+
+    .btn-pastel {
+      background-color: #f8a5c2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      transition: 0.3s ease;
+    }
+
+    .btn-pastel:hover {
+      background-color: #e684a4;
+      transform: scale(1.05);
+      animation: wiggle 0.3s ease-in-out;
+    }
+
+    .nav-link {
+      font-weight: 600;
+    }
+
+    .nav-link:hover {
+      text-decoration: underline;
+    }
+
+    .card {
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .cute-img {
+      width: 100px;
+      height: auto;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* ========== Animations ========== */
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInLeft {
+      0% {
+        transform: translateX(-100%);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes wiggle {
+
+      0%,
+      100% {
+        transform: rotate(0deg);
+      }
+
+      25% {
+        transform: rotate(1.5deg);
+      }
+
+      50% {
+        transform: rotate(-1.5deg);
+      }
+
+      75% {
+        transform: rotate(1deg);
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    /* Glow on input focus */
+    form input:focus,
+    form textarea:focus {
+      box-shadow: 0 0 8px #a0d4ff66;
+      transition: box-shadow 0.3s ease;
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+      }
+    }
